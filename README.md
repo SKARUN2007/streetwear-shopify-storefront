@@ -1,12 +1,22 @@
 # Shopify eCommerce Storefront — Streetwear Fashion Brand
 
-A custom Shopify storefront engineered as a freelance client project for a streetwear fashion label, focused on high-conversion browsing and brand presentation.
+A custom Shopify storefront engineered as a freelance client project for a streetwear fashion label, designed around drop culture, visual storytelling, and high-conversion checkout flows.
+
+## Storefront Conversion Architecture
+
+```mermaid
+flowchart LR
+    A["Drop Countdown Hero"] --> B["Interactive Lookbook & Collections"]
+    B --> C["Product Detail + Custom Size Guide"]
+    C --> D["Cart Drawer & Account Management"]
+    D --> E["Shopify Checkout"]
+```
 
 ## Key Features
 
-- **Interactive Lookbook:** Visual collection showcase tailored for streetwear drops.
-- **Dynamic Drop Countdown Timer:** Real-time countdown module for upcoming product releases.
-- **Conversion Flows:** Custom size guide, collection filtering, cart drawer, and customer account flows.
+- **Interactive Lookbook:** Editorial visual browsing tailored for seasonal streetwear drops.
+- **Dynamic Drop Countdown Timer:** Real-time launch countdown module for upcoming releases.
+- **Conversion UX:** Custom sizing guide, curated collection filtering, slide-out cart, and customer account flows.
 
 ## Tech Stack
 
